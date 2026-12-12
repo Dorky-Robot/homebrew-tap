@@ -1,30 +1,30 @@
 class Abot < Formula
   desc "CLI for a git-based ecosystem log: orient, start, land, dead-end, park, ticket"
   homepage "https://github.com/Dorky-Robot/abot"
-  version "2.9.0"
+  version "2.10.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Dorky-Robot/abot/releases/download/v2.9.0/abot-aarch64-apple-darwin.tar.gz"
-      sha256 "bd710c65d76dd62e56418b40c81034aea67d638b6eb826824e9ee555a379de85"
+      url "https://github.com/Dorky-Robot/abot/releases/download/v2.10.0/abot-aarch64-apple-darwin.tar.gz"
+      sha256 "763898e99734eafbec7a10985117d8abbccef34ab0fd81edeeea5f3024ce1ecb"
     end
 
     on_intel do
-      url "https://github.com/Dorky-Robot/abot/releases/download/v2.9.0/abot-x86_64-apple-darwin.tar.gz"
-      sha256 "8d75c946ef02c4d792dd96f9ebd50aab83d91de03f4c921b1b48a0934a4a7bc3"
+      url "https://github.com/Dorky-Robot/abot/releases/download/v2.10.0/abot-x86_64-apple-darwin.tar.gz"
+      sha256 "d8da7ec8d2f89143a2d482298964cb16a0f64af00f1ef91d5cd589f988438f69"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Dorky-Robot/abot/releases/download/v2.9.0/abot-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a9efe35ccbd1853b753c98ede1e29f74e81668a4fbb17796b166ea9e8793b3ab"
+      url "https://github.com/Dorky-Robot/abot/releases/download/v2.10.0/abot-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c29d73fcd5cde72d337e80c64eac271acdf77485c8fd3422dba9fd397520c62c"
     end
 
     on_intel do
-      url "https://github.com/Dorky-Robot/abot/releases/download/v2.9.0/abot-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a3ab91a5edbf964fbfbbdefcfc3485646cc004687ac69457a022e386afd00421"
+      url "https://github.com/Dorky-Robot/abot/releases/download/v2.10.0/abot-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6175276976c4469f704829788a66c5b3732063c31b250bc429dc643e2a967023"
     end
   end
 
