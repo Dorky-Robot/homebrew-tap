@@ -1,18 +1,18 @@
 class Tunnels < Formula
   desc "Cloudflare tunnels across a fleet of Macs: a config file, a CLI and an agent"
   homepage "https://github.com/Dorky-Robot/tunnels"
-  version "0.25.2"
+  version "0.25.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Dorky-Robot/tunnels/releases/download/v0.25.2/tunnels-v0.25.2-aarch64-apple-darwin.tar.gz"
-      sha256 "f9d2cbbb0ace77f7a1876cf4697f2c1e2061605b90dccd3ae2f40fbcda0ec2d6"
+      url "https://github.com/Dorky-Robot/tunnels/releases/download/v0.25.3/tunnels-v0.25.3-aarch64-apple-darwin.tar.gz"
+      sha256 "44a95737909dd16dcd43be11e533d68545c0602e8f15bc9cb0759543f06f29a5"
     end
 
     on_intel do
-      url "https://github.com/Dorky-Robot/tunnels/releases/download/v0.25.2/tunnels-v0.25.2-x86_64-apple-darwin.tar.gz"
-      sha256 "3dba8c0e1c562e7ef576a13dce6f827f332b48c062c39b02da19f367deb4fd49"
+      url "https://github.com/Dorky-Robot/tunnels/releases/download/v0.25.3/tunnels-v0.25.3-x86_64-apple-darwin.tar.gz"
+      sha256 "cf4067f3e72aa6992346b7921acf13062303d5e6185c5dd0f6976918197461eb"
     end
   end
 
